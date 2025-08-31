@@ -1,0 +1,232 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this template
+*/
+/* 
+    Created on : 13 de jun. de 2024, 20:46:38
+    Author     : adria
+*/
+
+body{
+    
+   
+    background:#F0FFFF;
+    font-family: arial;
+    font-size:larger;
+    text-justify:inter-word;
+    font-style:inherit;
+     
+}
+
+.Menu{
+    
+    background-color:#483D8B;
+    border: 1px solid #4B0082;
+    border-radius: 10px;
+    
+}
+
+.item-menu{
+    
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(7, 180px);
+    list-style: none;
+    li {color: #ffffff}  
+}
+
+#imagem1 {
+    
+    text-align: center;
+    border: 1px solid #4B0082;
+    background-color:#4B0082;
+    border-radius: 20px;
+    background: radial-gradient(0deg, rgba(40,5,88,0.9724264705882353) 6%, rgba(102,8,241,0.6699054621848739) 100%);
+    opacity: 0.9;
+    
+
+}
+
+#imagem2{
+    
+    text-align: center;
+    
+}
+
+#imagem04{
+    
+    border: 0px;
+    border: 1px solid #4B0082;
+    background-color:#4B0082;
+    background: linear-gradient(0deg, rgba(40,5,88,0.9724264705882353) 6%, rgba(143,76,242,0.6699054621848739) 100%);
+    border-radius: 10px;
+    list-style:disc;
+    li {color:#ffffff};
+    text-align:left;
+    p  {font-size:large};
+    white-space:nowrap;
+    
+    
+    
+}
+
+#lista4{
+    
+    display: inline-block;
+    vertical-align: top;
+    width: 60%;
+    margin-right: 60%
+    
+    
+    
+}
+
+#lista2{
+    
+    display: inline-block;
+    vertical-align: top;
+    width: 20%;
+    margin-right: 20%
+    
+          
+}
+
+#lista3{
+    
+    list-style:disc;
+    li {color:black}
+    
+    
+    
+}
+
+#texto3{
+    
+    text-align:"center";
+    p {color:black}
+    background-color:#6A5ACD;
+    padding: 15px 15px 10px 20px;
+    border-radius: 10px;
+    line-height: 1.6;
+    
+    
+    
+}
+
+#texto1{
+    
+    text-align:"center";
+    p {color:#191970}
+    padding: 15px 15px 10px 20px;
+    border-radius: 10px;
+    line-height: 1.6;
+    border: 1px solid #6A5ACD;
+       
+}
+
+#texto2{
+    
+    text-align:"center";
+    p {color: #191970}
+    background-color:#6A5ACD;
+    padding: 15px 15px 10px 20px;
+    border-radius: 10px; 
+    
+}
+
+#lista1{
+    
+    list-style:disc;
+    li {color:#191970}
+    
+    
+}
+
+#cabecalho1{
+    
+    border: 2px solid white;
+    border-radius: 10px;
+    background: radial-gradient(circle, rgba(5,74,139,1) 25%, rgba(62,75,89,1) 96%);
+    padding: 0px 15px 10px 20px;
+    text-align: justify-all; 
+    text-align: center; 
+    font-size: x-large;
+    h3 {color:#F5FFFA}
+    
+}
+
+#cabecalho1:hover{
+    
+    font-size: 130%;
+    
+}
+
+
+
+
+#cabecalho2{
+
+    border: 1px solid #6A5ACD;
+    background: radial-gradient(circle, rgba(5,74,139,1) 25%, rgba(62,75,89,1) 96%);
+    border-radius: 10px;
+    padding: 0px 15px 10px 20px;
+    text-align: justify-all; 
+    text-align: center; 
+    font-size: x-large;
+    h3 {color:#F5FFFA}
+    li {color:#F5FFFA}
+    
+}
+
+#cabecalho2:hover{
+    
+    font-size:130%;
+    
+}
+
+
+
+
+
+#cabecalho3{
+   
+    border: 1px solid #6A5ACD;
+    border-radius: 10px;
+    background-color:#6A5ACD;
+    background: radial-gradient(circle, rgba(5,74,139,1) 25%, rgba(62,75,89,1) 96%);
+    padding: 0px 15px 10px 20px;
+    text-align: justify-all; 
+    text-align: center; 
+    font-size: x-large;
+    h3 {color:#F5FFFA}
+   
+}
+
+#cabecalho3:hover{
+    
+    font-size:130%;
+    
+}
+
+
+#contato{
+    
+    text-align: center;
+    font-size: large;
+    h4 {color: #F5FFFA}
+    border: 1px solid #6A5ACD;
+    border-radius: 20px;
+    background-color:#6A5ACD;
+    background: linear-gradient(0deg, rgba(40,5,88,0.9724264705882353) 6%, rgba(102,8,241,0.6699054621848739) 100%);
+    padding: 0 15px 10px 20px;
+    p {color: #F0FFFF};
+    
+}
+
+#contato:hover{
+    
+    font-size:120%;
+    p {font-style:inherit}
+    
+}
+
